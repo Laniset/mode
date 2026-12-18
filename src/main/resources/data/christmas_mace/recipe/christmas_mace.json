@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SDS",
+    " I ",
+    " I "
+  ],
+  "key": {
+    "S": { "item": "minecraft:snow_block" },
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "id": "christmas_mace:christmas_mace", "count": 1 }
+}
